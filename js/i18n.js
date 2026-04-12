@@ -6,7 +6,7 @@ const i18n = {
     // 中文语言包
     zh: {
         // 导航
-        logo: '华美建筑装饰',
+        logo: '广东滢瑞',
         'nav.home': '首页',
         'nav.about': '关于我们',
         'nav.services': '服务项目',
@@ -14,11 +14,11 @@ const i18n = {
         'nav.contact': '联系我们',
 
         // Hero
-        'hero.title1': '打造您的理想空间',
-        'hero.subtitle1': '专业团队，精湛工艺，为您创造完美的居住与工作环境',
+        'hero.title1': '用心倾注每一个温馨家园',
+        'hero.subtitle1': '集建筑、装饰设计、工程施工、配套建设等一站式服务的综合性企业',
         'hero.cta': '立即咨询',
-        'hero.title2': '15年专注建筑装饰',
-        'hero.subtitle2': '500+成功案例，200+满意客户，品质值得信赖',
+        'hero.title2': '专注建设工程品质',
+        'hero.subtitle2': '注册资本550万，多项专业资质，品质值得信赖',
         'hero.cta2': '查看案例',
         'hero.title3': '一站式装修服务',
         'hero.subtitle3': '从设计到施工，从软装到验收，全程无忧',
@@ -26,11 +26,11 @@ const i18n = {
 
         // 关于我们
         'about.title': '关于我们',
-        'about.subtitle': '专业团队，用心服务每一位客户',
-        'about.heading': '华美建筑装饰',
-        'about.desc1': '华美建筑装饰成立于2009年，是一家专业从事住宅、商业空间、办公环境设计与施工的综合性装饰公司。',
-        'about.desc2': '我们拥有经验丰富的设计团队和施工团队，秉承"品质第一、客户至上"的服务理念，为每一位客户打造理想的空间环境。',
-        'about.desc3': '多年来，我们完成了500多个装修项目，服务了200多位客户，赢得了良好的口碑和信任。',
+        'about.subtitle': '用心倾注每一个温馨家园',
+        'about.heading': '广东滢瑞建设工程',
+        'about.desc1': '佛山滢瑞装饰工程有限公司2019年成立至今，因公司发展需要，2023年正式成立广东滢瑞建设工程有限公司（简称：广东滢瑞），是一家集建筑、装饰设计、工程施工、配套建设等一站式服务的综合性企业。',
+        'about.desc2': '公司注册资本550万，拥有建设工程施工、施工专业作业、室内装饰装修、房地产开发经营、建设工程设计、园林绿化工程施工、建筑劳务分包等多项资质。',
+        'about.desc3': '我们秉承"用心倾注每一个温馨家园"的理念，提供从设计到施工、从软装到验收的一站式服务，为客户打造理想的空间环境。',
         'about.imageAlt': '公司形象',
 
         // 统计数据
@@ -75,11 +75,11 @@ const i18n = {
         'contact.title': '联系我们',
         'contact.subtitle': '期待与您的合作，为您打造理想空间',
         'contact.addressLabel': '公司地址',
-        'contact.address': '北京市朝阳区建国路88号现代城A座1208室',
+        'contact.address': '广东省佛山市南海区桂城街道夏南路61号创越时代文化创意园1座1304室',
         'contact.phoneLabel': '联系电话',
         'contact.emailLabel': '电子邮箱',
         'contact.hoursLabel': '营业时间',
-        'contact.hours': '周一至周六 9:00 - 18:00',
+        'contact.hours': '9:00 - 12:00 / 14:00 - 18:00',
         'contact.form.name': '姓名',
         'contact.form.phone': '电话',
         'contact.form.email': '邮箱',
@@ -87,14 +87,14 @@ const i18n = {
         'contact.form.submit': '提交咨询',
 
         // 页脚
-        'footer.tagline': '专业建筑装饰，品质生活之选',
+        'footer.tagline': '用心倾注每一个温馨家园',
         'footer.rights': '保留所有权利'
     },
 
     // 英文语言包
     en: {
         // Navigation
-        logo: 'Huamei Decoration',
+        logo: 'Guangdong Yingrui',
         'nav.home': 'Home',
         'nav.about': 'About Us',
         'nav.services': 'Services',
@@ -102,11 +102,11 @@ const i18n = {
         'nav.contact': 'Contact',
 
         // Hero
-        'hero.title1': 'Create Your Ideal Space',
-        'hero.subtitle1': 'Professional team, exquisite craftsmanship, creating perfect living and working environments for you',
+        'hero.title1': 'Pour Every Heart Into Every Warm Home Garden',
+        'hero.subtitle1': 'A comprehensive enterprise offering integrated one-stop services spanning architecture, decorative design, engineering construction, and ancillary infrastructure development',
         'hero.cta': 'Contact Us',
-        'hero.title2': '15 Years of Excellence',
-        'hero.subtitle2': '500+ successful projects, 200+ satisfied clients, quality you can trust',
+        'hero.title2': 'Dedicated to Construction Quality',
+        'hero.subtitle2': 'Registered capital of 5.5 million, multiple professional qualifications, quality you can trust',
         'hero.cta2': 'View Projects',
         'hero.title3': 'One-Stop Renovation Service',
         'hero.subtitle3': 'From design to construction, from furnishing to inspection, worry-free throughout',
@@ -114,11 +114,11 @@ const i18n = {
 
         // About
         'about.title': 'About Us',
-        'about.subtitle': 'Professional team, dedicated service for every client',
-        'about.heading': 'Huamei Decoration',
-        'about.desc1': 'Huamei Decoration was established in 2009, specializing in residential, commercial, and office space design and construction.',
-        'about.desc2': 'We have an experienced design and construction team, adhering to the service philosophy of "Quality First, Customer First", creating ideal spaces for every client.',
-        'about.desc3': 'Over the years, we have completed more than 500 renovation projects and served over 200 clients, earning a strong reputation and trust.',
+        'about.subtitle': 'Pour every heart into every warm home garden',
+        'about.heading': 'Guangdong Yingrui Construction Engineering',
+        'about.desc1': 'Foshan Yingrui Decoration Engineering Co., Ltd. was established in 2019. To meet its expanding business needs, Guangdong Yingrui Construction Engineering Co., Ltd. (Abbreviated as: Guangdong Yingrui) was formally established in 2023 as a comprehensive enterprise offering integrated one-stop services spanning architecture, decorative design, engineering construction, and ancillary infrastructure development.',
+        'about.desc2': 'The company has a registered capital of 5.5 million, with qualifications including construction engineering, professional construction operations, interior decoration, real estate development, engineering design, landscape greening, construction labor subcontracting, and more.',
+        'about.desc3': 'We adhere to the philosophy of "Pouring every heart into every warm home garden", providing one-stop services from design to construction, from furnishing to inspection, creating ideal spaces for every client.',
         'about.imageAlt': 'Company Image',
 
         // Stats
@@ -163,11 +163,11 @@ const i18n = {
         'contact.title': 'Contact Us',
         'contact.subtitle': 'Looking forward to working with you to create your ideal space',
         'contact.addressLabel': 'Address',
-        'contact.address': 'Room 1208, Tower A, Modern City, No. 88 Jianguo Road, Chaoyang District, Beijing',
+        'contact.address': 'Room 1304, Building 1, Chuangyue Times Cultural and Creative Park, No. 61, Xia\'nan Road, Guicheng Street, Nanhai District, Foshan City, Guangdong Province',
         'contact.phoneLabel': 'Phone',
         'contact.emailLabel': 'Email',
         'contact.hoursLabel': 'Business Hours',
-        'contact.hours': 'Mon - Sat 9:00 - 18:00',
+        'contact.hours': '9:00 - 12:00 / 14:00 - 18:00',
         'contact.form.name': 'Name',
         'contact.form.phone': 'Phone',
         'contact.form.email': 'Email',
@@ -175,7 +175,7 @@ const i18n = {
         'contact.form.submit': 'Submit Inquiry',
 
         // Footer
-        'footer.tagline': 'Professional decoration, quality life',
+        'footer.tagline': 'Pour every heart into every warm home garden',
         'footer.rights': 'All rights reserved'
     },
 

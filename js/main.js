@@ -21,6 +21,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 初始化联系表单
     initContactForm();
+
+    // 初始化灯箱
+    initLightbox();
 });
 
 // 导航栏功能
@@ -244,6 +247,82 @@ function initContactForm() {
         // 重置表单
         form.reset();
     });
+}
+
+// 灯箱（Lightbox）功能
+function initLightbox() {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCounter = document.getElementById('lightboxCounter');
+    const closeBtn = document.getElementById('lightboxClose');
+    const prevBtn = document.getElementById('lightboxPrev');
+    const nextBtn = document.getElementById('lightboxNext');
+    const overlay = lightbox.querySelector('.lightbox-overlay');
+
+    let currentImages = [];
+    let currentIndex = 0;
+
+    // 点击项目卡片打开灯箱
+    document.querySelectorAll('.project-card[data-gallery]').forEach(card => {
+        card.addEventListener('click', () => {
+            const images = JSON.parse(card.getAttribute('data-images'));
+            if (images && images.length > 0) {
+                currentImages = images;
+                currentIndex = 0;
+                showImage();
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        });
+    });
+
+    function showImage() {
+        lightboxImage.src = currentImages[currentIndex];
+        lightboxCounter.textContent = `${currentIndex + 1} / ${currentImages.length}`;
+    }
+
+    function closeLightbox() {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+        lightboxImage.src = '';
+    }
+
+    function showPrev() {
+        currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+        showImage();
+    }
+
+    function showNext() {
+        currentIndex = (currentIndex + 1) % currentImages.length;
+        showImage();
+    }
+
+    closeBtn.addEventListener('click', closeLightbox);
+    overlay.addEventListener('click', closeLightbox);
+    prevBtn.addEventListener('click', showPrev);
+    nextBtn.addEventListener('click', showNext);
+
+    // 键盘操作
+    document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showPrev();
+        if (e.key === 'ArrowRight') showNext();
+    });
+
+    // 触摸滑动支持
+    let touchStartX = 0;
+    lightbox.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    lightbox.addEventListener('touchend', (e) => {
+        const diff = touchStartX - e.changedTouches[0].screenX;
+        if (Math.abs(diff) > 50) {
+            if (diff > 0) showNext();
+            else showPrev();
+        }
+    }, { passive: true });
 }
 
 // 平滑滚动（兼容性处理）
