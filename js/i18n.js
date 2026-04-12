@@ -85,6 +85,7 @@ const i18n = {
         'contact.form.email': '邮箱',
         'contact.form.message': '留言',
         'contact.form.submit': '提交咨询',
+        'contact.qrLabel': '微信扫码咨询',
 
         // 页脚
         'footer.tagline': '用心倾注每一个温馨家园',
@@ -173,6 +174,7 @@ const i18n = {
         'contact.form.email': 'Email',
         'contact.form.message': 'Message',
         'contact.form.submit': 'Submit Inquiry',
+        'contact.qrLabel': 'Scan to Contact',
 
         // Footer
         'footer.tagline': 'Pour every heart into every warm home garden',

@@ -19,9 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // 初始化语言切换
     initLanguageSwitch();
 
-    // 初始化联系表单
-    initContactForm();
-
     // 初始化灯箱
     initLightbox();
 });
@@ -214,38 +211,6 @@ function initLanguageSwitch() {
 
     langBtn.addEventListener('click', () => {
         i18n.toggleLang();
-    });
-}
-
-// 联系表单
-function initContactForm() {
-    const form = document.getElementById('contactForm');
-
-    form.addEventListener('submit', (e) => {
-        e.preventDefault();
-
-        // 获取表单数据
-        const formData = new FormData(form);
-        const data = {
-            name: formData.get('name'),
-            phone: formData.get('phone'),
-            email: formData.get('email'),
-            message: formData.get('message')
-        };
-
-        // 这里可以添加实际的表单提交逻辑
-        // 由于是静态网站，这里只做演示
-        console.log('Form submitted:', data);
-
-        // 显示成功提示
-        const currentLang = i18n.currentLang;
-        const message = currentLang === 'zh'
-            ? '感谢您的咨询，我们会尽快与您联系！'
-            : 'Thank you for your inquiry. We will contact you soon!';
-        alert(message);
-
-        // 重置表单
-        form.reset();
     });
 }
 

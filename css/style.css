@@ -631,12 +631,37 @@ img {
     font-size: 0.9375rem;
 }
 
-/* 联系表单 */
-.contact-form {
+/* 二维码区域 */
+.contact-qr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-placeholder {
+    width: 260px;
+    height: 300px;
     background: var(--background);
-    padding: 2rem;
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--text-lighter);
+    border: 1px solid var(--border);
+}
+
+.qr-placeholder svg {
+    width: 64px;
+    height: 64px;
+    color: var(--text-lighter);
+}
+
+.qr-placeholder span {
+    font-size: 0.9375rem;
+    color: var(--text-light);
 }
 
 .form-group {
